@@ -2,7 +2,7 @@
 
 Steam판 **Ys VI: The Ark of Napishtim** 비공식 한글패치입니다. 게임 파일은 포함하지 않으며, 설치할 때 내 PC의 게임 파일에 번역과 한글 글꼴을 덧입힙니다.
 
-**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-vi-korean-patch/releases/download/v0.9.1/Ys-VI-Korean-Patch-v0.9.1.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-vi-korean-patch/releases/tag/v0.9.1)
+**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-vi-korean-patch/releases/download/v0.9.2/Ys-VI-Korean-Patch-v0.9.2.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-vi-korean-patch/releases/tag/v0.9.2)
 
 ![타이틀 화면](images/vi_title.jpg)
 ![대사 화면](images/vi_dialog.jpg)
@@ -15,7 +15,7 @@ Steam판 **Ys VI: The Ark of Napishtim** 비공식 한글패치입니다. 게임
 
 ## 참고
 
-시험판입니다. 새로 고친 그림 글자는 실제 게임 화면에서 충분히 확인하지 못했습니다. v0.9가 설치돼 있으면 v0.9의 제거를 먼저 실행하세요.
+시험판입니다. 새로 고친 그림 글자는 실제 게임 화면에서 충분히 확인하지 못했습니다. v0.9 또는 v0.9.1이 설치돼 있으면 해당 버전의 제거를 먼저 실행하세요. 장비·불러오기 화면의 일부 문구는 글꼴 한계로 영어로 표시됩니다.
 
 ## 알림
 
